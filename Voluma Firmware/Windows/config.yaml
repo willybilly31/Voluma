@@ -1,0 +1,11 @@
+# Top, middle, and bottom sliders. Use Windows process names.
+slider_mapping:
+  0: Discord.exe
+  1: Spotify.exe
+  2: firefox.exe
+
+# Set this to the XIAO's USB data COM port.
+com_port: COM5
+baud_rate: 9600
+invert_sliders: false
+noise_reduction: low
