@@ -1,13 +1,13 @@
 ﻿Reference,Part,Qty needed,Estimated line cost USD,Basis,Source
-U1,Seeed Studio XIAO RP2040,1,5.40,Board without headers,https://www.seeedstudio.com/XIAO-RP2040-v1-0-p-5026.html
-D1,Cree CLV1A-FKB common-anode RGB LED,1,1.39,C5345899 minimum order,https://www.lcsc.com/product-detail/C5345899.html
-R3,680 Ω 0603,1,0.21,C23228 minimum order,https://www.lcsc.com/product-detail/C23228.html
-"R4, R5",330 Ω 0603,2,0.21,C23138 minimum order,https://www.lcsc.com/product-detail/C23138.html
-"RV1, RV2, RV3",Bourns PTA4543-2015DPB103 10 kΩ,3,9.93,C17444183 at $3.31 each,https://www.lcsc.com/product-detail/C17444183.html
+U1,Seeed Studio XIAO RP2040,1,7.40,C22184628 without headers,https://www.lcsc.com/product-detail/C22184628.html
+D1,Cree CLV1A-FKB common-anode RGB LED,1,0.77,C5345899 minimum order,https://www.lcsc.com/product-detail/C5345899.html
+R3,680 Ω 0603,1,0.20,C23228 minimum order,https://www.lcsc.com/product-detail/C23228.html
+"R4, R5",330 Ω 0603,2,0.14,C23138 minimum order,https://www.lcsc.com/product-detail/C23138.html
+"RV1, RV2, RV3",Bourns PTA4543-2015DPB103 10 kΩ,3,10.29,C17444183 at $3.4309 each,https://www.lcsc.com/product-detail/C17444183.html
 "SW2, SW3, SW4",PCB-mount MX switches,3,6.50,One pack assumed,https://www.aliexpress.com/item/1005007891400560.html
 PCB,Voluma PCB order,1,2.00,One batch of 5 bare boards,https://jlcpcb.com/
 Case,PLA base and lid,1,1.70,85 g at $20/kg,
 H1 to H4,M3 × 6 mm thread-forming screws for plastic,4,1.00,$0.25 each,
 Lid,Thin double-sided tape,1,0.20,Short strips,
-Shipping,All orders combined,1,15.00,Budget allowance,
-,Estimated total before tax,,43.54,,
+Shipping,All orders combined,1,17.27,LCSC $13.27 + JLCPCB $1.50 + AliExpress ~$2.50,
+,Estimated total before tax,,47.47,,
