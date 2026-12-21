@@ -34,7 +34,7 @@ Quantities are for one board. Costs are in USD before tax.
 
 ## Build Guide
 1. Order the pcbs from wherever, using the fabrication files inside the project. Order the parts from the BOM aswell. https://github.com/willybilly31/Voluma/blob/main/Voluma/production/Voluma.zip
-2. Download the case files and import into slicer of choice to then send to your printer to 3d print. https://github.com/willybilly31/Voluma/blob/main/CAD/VolumaCase.step
+2. Download [Case.step](CAD/Case.step), open it in your slicer and print the base and lid. To edit the design, open [Case.sc](CAD/Case.sc) in SolidCraft.
 3. Solder the board. Everything should be hand solderable with a regular soldering iron.
 4. Follow the [CircuitPython and Windows setup guide](Voluma%20Firmware/README.md) while the XIAO buttons are accessible. Test everything to make sure they all work.
 5. Unplug the cable and push the board down in the case untill the screw holes are touching the standoffs. Then screw the board into the screw holes.
